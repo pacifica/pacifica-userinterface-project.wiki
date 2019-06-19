@@ -29,11 +29,11 @@ Note: to render the above go to https://mermaidjs.github.io/mermaid-live-editor/
 
 ## Repository Locations
 
- A. [Pacifica Project Template](https://github.com/pacifica/pacifica-userinterface-project)
- B. [Pacifica Core Install Subprofile](https://github.com/pacifica/pacifica-userinterface-core)
- C. [Pacifica Modules](https://github.com/pacifica/pacifica-drupal-modules)
- D. [Lightning Install Profile](https://github.com/acquia/lightning)
- E. Lightning Modules
+ 1. [Pacifica Project Template](https://github.com/pacifica/pacifica-userinterface-project)
+ 1. [Pacifica Core Install Subprofile](https://github.com/pacifica/pacifica-userinterface-core)
+ 1. [Pacifica Modules](https://github.com/pacifica/pacifica-drupal-modules)
+ 1. [Lightning Install Profile](https://github.com/acquia/lightning)
+ 1. Lightning Modules
    1. [Lightning API](https://www.drupal.org/project/lightning_api)
    1. [Lightning Media](https://www.drupal.org/project/lightning_media)
    1. [Lightning Core](https://www.drupal.org/project/lightning_core)

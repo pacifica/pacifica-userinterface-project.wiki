@@ -9,6 +9,8 @@ This allows Pacifica users to consume different parts of the
 dependency chain without consuming the entire thing, unless they
 want to.
 
+![Drupal Repository Diagram](https://raw.github.com/pacifica/pacifica-docs/master/drupal/ComposerDepsDiagram.svg)
+
 ```mermaid
 graph LR
 A[Pacifica Project <br/> Template] --> B[Pacifica Core <br/> Install Subprofile]

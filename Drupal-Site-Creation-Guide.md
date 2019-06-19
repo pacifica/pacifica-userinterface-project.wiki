@@ -73,3 +73,9 @@ The steps to create a Pacifica Drupal site are as follows:
     ```
     ./vendor/bin/drush si --db-url=mysql://user:password@localhost:3306/database --site-name=Pacifica pacifica
     ```
+
+## References
+
+ 1. [Lightning Install Docs](https://github.com/acquia/lightning/blob/8.x-4.x/README.md)
+ 1. [Composer Drupal Project](https://github.com/drupal-composer/drupal-project/blob/8.x/README.md)
+ 1. [Drush Docs](https://drushcommands.com/drush-9x/site/site:install)
